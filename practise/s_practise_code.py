@@ -1,3 +1,6 @@
+# OOPs Concepts
+# classes and objects
+
 class Car:
     def __init__(self,name,year,color,speed_limit):
         self.Name = name
@@ -41,6 +44,10 @@ print(balance)
 calculator(10,20)
 
 
+
+
+# Inheritance
+
 class Parent:
     def get_mobile(self): # instance method
         print("Samsung Edge")
@@ -53,3 +60,27 @@ class child(Parent):
 c1 = child()
 c1.get_bike()
 c1.get_mobile()
+
+
+# Polymorphism
+
+class Parent:
+    def car(self):
+        print("Maruthi 800")
+
+    def land(self):
+        print("Agricultural land")
+
+class Child(Parent):
+    def car(self):
+        print("Modified Maruthi 800")
+    def land(self):
+        print("Apartment")
+
+c = Child()
+c.car()
+c.land()
+
+p = Parent()
+p.land()
+p.car()
