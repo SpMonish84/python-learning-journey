@@ -84,3 +84,34 @@ c.land()
 p = Parent()
 p.land()
 p.car()
+
+
+
+# Encapsulation
+class BankAccount:
+    def __init__(self,name,phone,password):
+        self.name = name
+        self._phone = phone
+        self.__password = password
+
+    def display(self):
+        print(f"Name: {self.name}")
+        print(f"Name: {self._phone}")
+        print(f"Name: {self.__password}")
+
+    def set_password(self, new_password):
+        self.__password = new_password
+        print("Password Updated...!")
+
+    def get_password(self):
+        return self.__password
+
+
+cust1 = BankAccount("Monish",8867846381,"secret123")
+cust1.display()
+cust1.name
+cust1._phone
+# cust1.__password
+
+cust1.set_password("Monish123")
+cust1.get_password()
