@@ -115,3 +115,33 @@ cust1._phone
 
 cust1.set_password("Monish123")
 cust1.get_password()
+
+
+
+# Abstraction
+
+from abc import ABC, abstractmethod # abc- abstract class method
+
+class fruits:
+    @abstractmethod
+    def shape(self):
+        pass
+    
+    @abstractmethod
+    def color(self):
+        pass
+
+    def category(self):
+        print("Edible Fruit")
+
+
+class Mango(fruits):
+    def shape(self):
+        print("Oval")
+    def color(self):
+        print("Orangish Red")
+
+    
+m = Mango()
+m.shape()
+m.color()
