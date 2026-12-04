@@ -145,3 +145,47 @@ class Mango(fruits):
 m = Mango()
 m.shape()
 m.color()
+
+
+# Collections Module
+# Deque - FIFO
+
+
+# Named Tuple
+from collections import namedtuple
+
+student = namedtuple('Student',["name","age","city"])
+s1 = student("Monish",22,"Bengaluru")
+print(s1)
+print(s1[0])
+print(s1.name)
+
+# Ordered Dictionary
+from collections import OrderedDict
+od = OrderedDict()
+
+od["a"] = 1
+od["b"] = 2
+od["c"] = 3
+print(od)
+
+# Counter
+
+from collections import Counter
+c = Counter("aeroplane")
+# print(c)
+
+from collections import ChainMap
+
+food = {"milk":100, "chips": 50,"jowar":30}
+clothes = {"shirt": 500,"Pants": 800}
+electronics = {"Mobile": 15000, "laptop": 60000}
+
+inventory = {**food,**clothes,**electronics}
+
+print(inventory)
+inventory = ChainMap(food,clothes,electronics)
+
+inventory["chips"] = 80
+print(inventory)
+print(food)
