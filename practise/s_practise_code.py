@@ -189,3 +189,26 @@ inventory = ChainMap(food,clothes,electronics)
 inventory["chips"] = 80
 print(inventory)
 print(food)
+
+
+# Regular Expressions
+import re
+text_data = "My ph no +91 8867846381"
+
+phone_no = "[0123456789]"
+
+# ph_no in text data
+# for char in text_data:
+#     if char.isnumeric():
+#         print(char,end = " ")
+
+
+text = "For technical assistance, contact us at support@helpdesk.com."
+email_pat = r"cc[a-zA-Z0-9]{1,}@[a-zA-Z]{1,}.[a-zA-Z]{1,}"
+email_result = re.findall(pattern = email_pat, string = text)
+print(email_result)
+
+for char in text_data:
+    if char.isnumeric():
+        print(char,end = " ")
+
